@@ -1,0 +1,94 @@
+/* Fondo galáctico + tipografía */
+body {
+  background-image: url('https://cdn.pixabay.com/photo/2016/01/27/15/25/space-1164579_1280.png');
+  color: white;
+  font-family: Arial, sans-serif;
+  text-align: center;
+}
+
+/* Imperio */
+.imperio {
+  background-color: red;
+  list-style: none;
+  padding: 10px 20px;
+  margin: 5px auto;
+  width: fit-content;
+  border-radius: 8px;
+  transition: all 0.3s ease-in-out;
+  color: white;
+  text-shadow: 1px 1px 2px black;
+}
+
+.imperio:hover {
+  box-shadow: 0 0 15px 5px rgba(255, 0, 0, 0.8),
+              0 0 30px 10px rgba(255, 50, 50, 0.6);
+  transform: scale(1.05);
+}
+
+/* Rebeldes */
+.rebeldes {
+  background-color: blue;
+  list-style: none;
+  padding: 10px 20px;
+  margin: 5px auto;
+  width: fit-content;
+  border-radius: 8px;
+  transition: all 0.3s ease-in-out;
+  color: white;
+  text-shadow: 1px 1px 2px black;
+}
+
+.rebeldes:hover {
+  box-shadow: 0 0 15px 5px rgba(0, 0, 255, 0.8),
+              0 0 30px 10px rgba(50, 50, 255, 0.6);
+  transform: scale(1.05);
+}
+
+/* IDs */
+#vader {
+  font-size: 28px;
+  font-weight: bold;
+}
+
+#luke {
+  font-style: italic;
+  font-size: 22px;
+}
+
+/* Soldados */
+.soldados {
+  border: 3px dashed white;
+  letter-spacing: 3px;
+}
+
+/* Apoyo */
+.apoyo {
+  text-align: center;
+  list-style: none;
+  padding: 0;
+}
+
+/* Naves */
+.naves {
+  text-transform: uppercase;
+  font-weight: bold;
+}
+
+/* Droides (imagenes centradas) */
+.droides {
+  text-align: center;
+}
+
+/* Extra credit */
+img {
+  max-height: 200px;
+  width: auto;
+  display: block;
+  margin: 10px auto;
+}
+
+/* Quitar viñetas generales */
+ul {
+  list-style: none;
+  padding: 0;
+}
